@@ -1,0 +1,50 @@
+{
+  "$schema": "https://json.schemastore.org/nest-cli",
+  "collection": "@nestjs/schematics",
+  "sourceRoot": "apps/pastebin-lite/src",
+  "compilerOptions": {
+    "deleteOutDir": true,
+    "webpack": true,
+    "tsConfigPath": "apps/pastebin-lite/tsconfig.app.json"
+  },
+  "monorepo": true,
+  "root": "apps/pastebin-lite",
+  "projects": {
+    "pastebin-lite": {
+      "type": "application",
+      "root": "apps/pastebin-lite",
+      "entryFile": "main",
+      "sourceRoot": "apps/pastebin-lite/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/pastebin-lite/tsconfig.app.json"
+      }
+    },
+    "api-gateway": {
+      "type": "application",
+      "root": "apps/api-gateway",
+      "entryFile": "main",
+      "sourceRoot": "apps/api-gateway/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/api-gateway/tsconfig.app.json"
+      }
+    },
+    "paste-service": {
+      "type": "application",
+      "root": "apps/paste-service",
+      "entryFile": "main",
+      "sourceRoot": "apps/paste-service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/paste-service/tsconfig.app.json"
+      }
+    },
+    "health-service": {
+      "type": "application",
+      "root": "apps/health-service",
+      "entryFile": "main",
+      "sourceRoot": "apps/health-service/src",
+      "compilerOptions": {
+        "tsConfigPath": "apps/health-service/tsconfig.app.json"
+      }
+    }
+  }
+}
